@@ -15,6 +15,6 @@ export NVM_DIR="$HOME/.config/nvm"
 
 source /usr/share/nvm/init-nvm.sh
 
-export PATH="$HOME/.cargo/bin:$PATH"
+export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$PATH"
 
 alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles --work-tree=$HOME'
