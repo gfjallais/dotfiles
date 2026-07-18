@@ -1,0 +1,3 @@
+[submodule ".local/share/caelestia"]
+	path = .local/share/caelestia
+	url = git@github.com:gfjallais/caelestia.git
